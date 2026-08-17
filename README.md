@@ -2,7 +2,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&color=blue&style=flat-square" alt="Profile Views" />
 
-I'm a **[Your Title, e.g., Full Stack Developer / Software Engineer]** based in **[Your Location]**. I love building scalable applications, exploring new technologies, and contributing to open-source projects.
+I'm a Full Stack Developer. I love building scalable applications, exploring new technologies, and contributing to open-source projects.
 
 ---
 
